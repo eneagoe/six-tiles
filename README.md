@@ -36,3 +36,7 @@ Or open `SixTiles.xcodeproj` in Xcode and run the **SixTiles** scheme.
 Everything can also be done with the mouse. Settings (`⌘,`) has the time limit, a last-seconds tick, and an option to show the running value while typing.
 
 Attempts are stored locally in `~/Library/Application Support/SixTiles`.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
